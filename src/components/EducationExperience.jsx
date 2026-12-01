@@ -99,7 +99,7 @@ const timeline = [
     icon: <Briefcase />,
     details: {
       company: "Beraten Software",
-      duration: "Feb 2025-Nov 2026",
+      duration: "Feb 2025-Dec 2026",
       position: "Software Engineer",
       badges: [
         { label: "JavaScript", category: "Languages" },

@@ -10,6 +10,7 @@ import travelSite from "../assets/imgs/projectPics/travelSite.png";
 import communitySite from "../assets/imgs/projectPics/communitySite.png";
 import janSite from "../assets/imgs/projectPics/janSite.png";
 import eduSite from "../assets/imgs/projectPics/eduSite.png";
+import skySite from "../assets/imgs/projectPics/skySite.png";
 import realEstateSite from "../assets/imgs/projectPics/realEstateSite.png";
 
 const badgeColors = {
@@ -21,6 +22,23 @@ const badgeColors = {
 };
 
 const projects = [
+  {
+    title: "Piping Solutions Website",
+    img: skySite,
+    drib: "https://dribbble.com/shots/27936479-Engineering-Website-Design",
+    externalLink: "https://skytechuae.com/",
+    figma:
+      "https://www.figma.com/design/PBSNCNqFvZDfpWmZ0EGmTy/SkyTech?node-id=0-1&t=wNvcvgEQ7TYSHnnu-1",
+    description:
+      "Redesigned and developed a professional corporate website for a UAE based piping solutions company replacing its outdated web presence into a modern and responsive interface with a focus on credibility.",
+    badges: [
+      { label: "NextJS", category: "WebDev" },
+      { label: "TypeScript", category: "WebDev" },
+      { label: "React", category: "WebDev" },
+      { label: "TailwindCSS", category: "WebDev" },
+      { label: "Figma", category: "WebDev" },
+    ],
+  },
   {
     title: "Education Website",
     img: eduSite,
@@ -222,7 +240,7 @@ export const Projects = () => {
                     href={project.externalLink}
                     target="_blank"
                   >
-                    See Site {project.status ? project.status : ""}
+                    See Live Site {project.status ? project.status : ""}
                   </a>
                 )}
               </div>
