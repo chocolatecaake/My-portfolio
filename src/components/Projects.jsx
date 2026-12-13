@@ -33,8 +33,7 @@ const projects = [
       "Redesigned and developed a professional corporate website for a UAE based piping solutions company replacing its outdated web presence into a modern and responsive interface with a focus on credibility.",
     badges: [
       { label: "NextJS", category: "WebDev" },
-      { label: "TypeScript", category: "WebDev" },
-      { label: "React", category: "WebDev" },
+      { label: "ReactJS", category: "WebDev" },
       { label: "TailwindCSS", category: "WebDev" },
       { label: "Figma", category: "WebDev" },
     ],
